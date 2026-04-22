@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Courses — ProgLearn</title>
+    <link rel="stylesheet" href="/src/styles/main.css" />
+  </head>
+  <body>
+    <div id="nav-root"></div>
+    <main class="page">
+      <div class="shell">
+        <div class="page-header">
+          <div>
+            <h1>Programming courses</h1>
+            <p>Browse the catalog. Admins can create, update, or remove courses from here.</p>
+          </div>
+          <a class="btn btn-primary" id="btn-new-course" href="/admin/course-new.html" hidden>New course</a>
+        </div>
+        <div id="course-list" class="course-grid"></div>
+      </div>
+    </main>
+    <script type="module" src="/src/pages/courses.ts"></script>
+  </body>
+</html>

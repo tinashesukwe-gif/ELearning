@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Log in — ProgLearn</title>
+    <script type="module" crossorigin src="/assets/login-D9I1_2dR.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/seed-CwQG05E8.js">
+    <link rel="stylesheet" crossorigin href="/assets/seed-B_2kfDHV.css">
+  </head>
+  <body>
+    <div id="nav-root"></div>
+    <div class="auth-layout">
+      <div class="auth-panel">
+        <h1>Welcome back</h1>
+        <p class="sub">Sign in as a student or admin. New here? <a href="/register.html">Register</a>.</p>
+        <div id="alert"></div>
+        <form id="login-form">
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="username" required />
+          </div>
+          <div class="form-field">
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" autocomplete="current-password" required />
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Log in</button>
+            <a class="btn btn-secondary" href="/index.html">Cancel</a>
+          </div>
+        </form>
+        <p class="muted" style="margin-top: 1.25rem">
+          Demo: admin and student accounts are seeded on first visit (see landing page footer).
+        </p>
+      </div>
+    </div>
+  </body>
+</html>

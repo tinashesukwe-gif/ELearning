@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register — ProgLearn</title>
+    <script type="module" crossorigin src="/assets/register-4svC5NNc.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/seed-CwQG05E8.js">
+    <link rel="stylesheet" crossorigin href="/assets/seed-B_2kfDHV.css">
+  </head>
+  <body>
+    <div id="nav-root"></div>
+    <div class="auth-layout">
+      <div class="auth-panel">
+        <h1>Create your student account</h1>
+        <p class="sub">Admin accounts are not self-service. Already have an account? <a href="/login.html">Log in</a>.</p>
+        <div id="alert"></div>
+        <form id="register-form">
+          <div class="form-field">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required />
+          </div>
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+          </div>
+          <div class="form-field">
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" autocomplete="new-password" required minlength="6" />
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Register & continue</button>
+            <a class="btn btn-secondary" href="/index.html">Home</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

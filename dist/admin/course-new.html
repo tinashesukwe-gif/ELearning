@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>New course — ProgLearn</title>
+    <script type="module" crossorigin src="/assets/courseNew-CEU64m_r.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/seed-CwQG05E8.js">
+    <link rel="stylesheet" crossorigin href="/assets/seed-B_2kfDHV.css">
+  </head>
+  <body>
+    <div id="nav-root"></div>
+    <main class="page">
+      <div class="shell" style="max-width: 640px">
+        <div class="page-header">
+          <div>
+            <h1>Create course</h1>
+            <p>Add a programming course to the catalog.</p>
+          </div>
+          <a class="btn btn-secondary" href="/courses.html">Back to courses</a>
+        </div>
+        <div class="card">
+          <div id="alert"></div>
+          <form id="course-form">
+            <div class="form-field">
+              <label for="title">Title</label>
+              <input id="title" name="title" required />
+            </div>
+            <div class="form-field">
+              <label for="language">Language / stack</label>
+              <input id="language" name="language" placeholder="e.g. Rust, TypeScript" required />
+            </div>
+            <div class="form-field">
+              <label for="level">Level</label>
+              <select id="level" name="level" required>
+                <option value="Beginner">Beginner</option>
+                <option value="Intermediate">Intermediate</option>
+                <option value="Advanced">Advanced</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="durationHours">Duration (hours)</label>
+              <input id="durationHours" name="durationHours" type="number" min="1" step="1" required />
+            </div>
+            <div class="form-field">
+              <label for="description">Description</label>
+              <textarea id="description" name="description" required></textarea>
+            </div>
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">Publish course</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

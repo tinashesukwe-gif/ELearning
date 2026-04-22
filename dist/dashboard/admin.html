@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin dashboard — ProgLearn</title>
+    <script type="module" crossorigin src="/assets/dashboardAdmin-D3jVzVNe.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/seed-CwQG05E8.js">
+    <link rel="stylesheet" crossorigin href="/assets/seed-B_2kfDHV.css">
+  </head>
+  <body>
+    <div id="nav-root"></div>
+    <main class="page">
+      <div class="shell">
+        <div class="page-header">
+          <div>
+            <h1>Admin dashboard</h1>
+            <p id="welcome-line">Manage the programming catalog.</p>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.5rem">
+            <a class="btn btn-primary" href="/admin/course-new.html">Create course</a>
+            <a class="btn btn-secondary" href="/courses.html">View courses</a>
+          </div>
+        </div>
+        <div class="dash-grid">
+          <article class="card stat">
+            <span class="stat__value" id="stat-courses">0</span>
+            <span class="stat__label">Published courses</span>
+          </article>
+          <article class="card stat">
+            <span class="stat__value" id="stat-students">0</span>
+            <span class="stat__label">Student accounts</span>
+          </article>
+          <article class="card stat">
+            <span class="stat__value" id="stat-admins">0</span>
+            <span class="stat__label">Admin accounts</span>
+          </article>
+        </div>
+        <h2 class="section-title" style="margin-top: 2rem">Quick actions</h2>
+        <ul class="list-plain card">
+          <li>
+            <span>Add a new programming course</span>
+            <a class="btn btn-sm btn-primary" href="/admin/course-new.html">New course</a>
+          </li>
+          <li>
+            <span>Edit or delete existing courses</span>
+            <a class="btn btn-sm btn-secondary" href="/courses.html">Catalog</a>
+          </li>
+          <li>
+            <span>Signed in as</span>
+            <span class="muted" id="profile-email"></span>
+          </li>
+        </ul>
+      </div>
+    </main>
+  </body>
+</html>
